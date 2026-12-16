@@ -17,16 +17,14 @@ header{position:absolute;inset:0 0 auto;padding:24px var(--edge);z-index:4;font-
 .headLinks{display:flex;gap:28px;align-items:center}
 .line{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .4s var(--ease);padding:4px 0}
 .line:hover,.line:focus-visible{background-size:100% 1px}
-#lang{padding:10px;font-size:14px}
+
 .hero{height:max(690px,100svh);display:grid;place-content:center;position:relative;text-align:center;isolation:isolate;overflow:clip;--w:min(100vw,158svh,2000px)}
-.hero h1{font-size:calc(var(--w)*.197);font-weight:600;line-height:.98;letter-spacing:-.088em;padding-right:.075em;position:relative;pointer-events:none;z-index:1;animation:titleIn 1s var(--ease) both}
+.hero h1{font-size:calc(var(--w)*.197);font-weight:600;line-height:.98;letter-spacing:-.088em;padding-right:.075em;position:relative;pointer-events:none;z-index:1}
 .hero h1 i{font:italic .99em/.85 'Times New Roman',serif;letter-spacing:-.06em}
 .fan{position:relative;width:var(--w);height:calc(var(--w)*.189);margin:auto auto calc(var(--w)*-.022);perspective:1500px}
-.sheet{position:absolute;top:20%;width:26%;left:37%;transform:translate(calc(var(--k)*62%),calc(var(--k)*var(--k)*6%)) rotate(calc(var(--k)*9deg));transition:transform .65s var(--ease),filter .4s;filter:grayscale(.8);z-index:var(--z);animation:deal 1.15s var(--ease) backwards}
+.sheet{position:absolute;top:20%;width:26%;left:37%;transform:translate(calc(var(--k)*62%),calc(var(--k)*var(--k)*6%)) rotate(calc(var(--k)*9deg));transition:transform .65s var(--ease),filter .4s;filter:grayscale(.8);z-index:var(--z)}
 .sheet img{box-shadow:0 12px 40px #0002,0 0 0 1px #0001;aspect-ratio:1.6;background:#ddd}
 .sheet:nth-child(3){filter:none}
-@keyframes deal{from{transform:translateY(25%) rotate(-6deg);opacity:0}}
-@keyframes titleIn{from{clip-path:inset(0 0 100%);translate:0 28px}to{clip-path:inset(-20%);translate:0 0}}
 @media(hover:hover){.sheet:hover,.sheet:focus-visible{filter:none;z-index:8;transform:translate(calc(var(--k)*59%),-16%) rotate(calc(var(--k)*3deg)) scale(1.09)}.fan:has(.sheet:hover){z-index:2}}
 .tagline{font-size:clamp(18px,1.56vw,34px);line-height:1.12;letter-spacing:-.045em;max-width:24em;text-wrap:balance;margin:2.1vw auto 0}
 .times{position:absolute;bottom:32px;left:var(--edge);right:var(--edge);text-align:left}
@@ -62,7 +60,7 @@ dialog.exiting{animation:fold .42s var(--ease) both}
 .bar{padding:20px var(--edge);position:sticky;top:0;background:inherit;z-index:2}
 .close{border-radius:50%;width:46px;height:46px;font-size:29px;background:var(--lime);color:#111}
 #navigation nav{padding:0 var(--edge);display:grid;align-content:center;min-height:calc(100svh - 110px)}
-#navigation a{display:flex;gap:3vw;align-items:baseline;font-size:min(10vw,15vh);letter-spacing:-.078em;line-height:1.07;border-top:1px solid #555;transition:.5s var(--ease)}
+#navigation a{display:flex;gap:3vw;align-items:baseline;font-size:min(10vw,15vh);letter-spacing:-.078em;line-height:1.07;border-top:1px solid #555;transition:padding .5s var(--ease),color .35s}
 #navigation a:hover,#navigation a:focus-visible{color:var(--lime);padding-left:4vw}
 #navigation a:after{content:'↗';margin-left:auto;font-size:.55em}
 #case{background:var(--paper);color:var(--ink)}.caseBody{padding:3vw var(--edge) 80px;display:grid;grid-template-columns:1.4fr 1fr;gap:4vw;align-items:center}.caseBody h2{font-size:clamp(46px,6vw,120px);margin:22px 0}.caseBody p{font-size:clamp(19px,1.65vw,36px);margin-bottom:20px}.caseBody .row{margin-top:42px}
@@ -70,9 +68,40 @@ dialog.exiting{animation:fold .42s var(--ease) both}
 @media(max-width:760px){.hero{--w:140vw;height:max(620px,100svh)}.headLinks>a:first-child{display:none}.headLinks{gap:12px}.brand{font-size:26px}.hero h1{font-size:27vw}.fan{height:31vw;margin-bottom:-2vw}.sheet{width:32%;left:34%;transform:translate(calc(var(--k)*35%),calc(var(--k)*var(--k)*5%)) rotate(calc(var(--k)*10deg))}.tagline{max-width:86vw;margin-top:7vw}.times{bottom:104px}.dock a,.dock button{padding:0 14px}.sectionTitle{display:block;margin-bottom:35px}.sectionTitle p{margin-top:20px}.index,.caseBody{display:block}.preview,.project .micro{display:none}.project,.project.active{padding:18px 0;gap:14px}.project img{display:block;width:26%}.service summary,.founder{padding:24px 0}.founder{display:grid;gap:12px}.founder small{text-align:left}.intro{margin:32px 0 48px}.caseBody img{margin-bottom:32px}#navigation a{font-size:13vw;padding:15px 0}.micro,time{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){.reveal{transition:opacity .75s,translate .9s var(--ease)}.waiting{opacity:0;translate:0 36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+#lang{display:flex;position:relative;isolation:isolate;padding:4px;background:#e6e6e3;border-radius:32px;font:bold 12px Arial;letter-spacing:0}
+#lang button{width:37px;height:32px;border-radius:30px;transition:color .35s}
+#lang:before{content:'';position:absolute;inset:4px auto 4px 4px;width:37px;border-radius:30px;background:var(--ink);transition:transform .45s var(--ease);z-index:-1}
+:lang(es)#lang:before{transform:translateX(100%)}
+#lang [aria-pressed=true]{color:white}
+#curtain{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:none;animation:safety 0s 3s forwards}
+@keyframes safety{to{visibility:hidden}}
+.blinds{position:absolute;inset:0;display:flex}
+.blinds b{background:#121212;flex:1;margin-right:-1px}
+#curtain .brand{position:relative;font-size:clamp(54px,8vw,146px);color:var(--paper)}
+#curtain i{font-size:1.13em}
+#curtain .brand:after{content:'';display:block;margin-top:18px;height:2px;background:var(--lime);transform-origin:left;animation:mark .72s var(--ease) both}
+@keyframes mark{from{transform:scaleX(0)}}
+#pointer{position:fixed;top:0;left:0;pointer-events:none;z-index:50;display:grid;place-items:center;opacity:0;transition:opacity .15s}
+#pointer span{position:absolute;border-radius:50%;width:12px;height:12px;background:var(--lime);box-shadow:0 0 0 1px #1116;display:grid;place-items:center;color:#111;font-size:0;transition:width .34s var(--ease),height .34s var(--ease),font-size .34s var(--ease),background .25s}
+#pointer.hot span{width:32px;height:32px;background:radial-gradient(var(--lime) 0 3px,#111 3px 4px,transparent 4px);box-shadow:0 0 0 1px #999}
+#pointer.view span{width:68px;height:68px;background:var(--lime);font-size:26px;box-shadow:none}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+body.tracking:not(:has(dialog[open])),body.tracking:not(:has(dialog[open])) :is(a,button,summary){cursor:none}
+body.tracking:not(:has(dialog[open])) #pointer{opacity:1}
+}
+.service{overflow:clip;overflow-clip-margin:5px}
+.service p{padding-bottom:40px;margin:0}
+.service summary:focus-visible{outline-offset:-3px}
+.service.closing summary:after{rotate:0deg}
+.service summary:hover:after{color:#646464}
+@media(max-width:370px){.headLinks{gap:7px;font-size:15px}.brand{font-size:23px}.dock a,.dock button{padding:0 10px}.project,.project.active{font-size:21px;gap:8px}}
+@media(prefers-reduced-motion:reduce){#curtain,#pointer{display:none}}
 </style></head>
 <body id="top">
-<header class="row"><a class="brand" href="#top">up<i>p</i>eria</a><div class="headLinks"><a class="line" href="#about" data-es="Nosotros">About us</a><a class="line" href="#contact" data-es="Contacto ↗">Contact ↗</a><button id="lang">ES</button></div></header>
+<div id="curtain" aria-hidden="true"><div class="blinds"><b></b><b></b><b></b><b></b><b></b></div><div class="brand">up<i>p</i>eria</div></div>
+<div id="pointer" aria-hidden="true"><span>↗</span></div>
+<header class="row"><a class="brand" href="#top">up<i>p</i>eria</a><div class="headLinks"><a class="line" href="#about" data-es="Nosotros">About us</a><a class="line" href="#contact" data-es="Contacto ↗">Contact ↗</a><div id="lang" role="group"><button lang="en" aria-label="English">EN</button><button lang="es" aria-label="Español">ES</button></div></div></header>
 <main><div class="hero"><div class="fan"></div><h1 aria-label="Upperia">up<i>p</i>eria</h1>
 <p class="tagline" data-es="Estudio digital independiente de diseño web, desarrollo y contenido.">Independent digital studio for web design, development and content.</p>
 <div class="times row micro"><div>Los Angeles<time id="la"></time></div><div>Cádiz<time id="cadiz"></time></div></div></div>
@@ -84,6 +113,7 @@ dialog.exiting{animation:fold .42s var(--ease) both}
 <footer id="contact"><div class="micro" data-es="Contacto">Contact</div><h2 data-es="Hablemos.">Let’s <em>talk.</em></h2><p data-es="Escríbele a Diego">Email Diego</p><a class="email line" href="mailto:diegoarincona99@gmail.com">diegoarincona99@gmail.com ↗</a><div class="row"><span>© Upperia Studio</span><a href="#top" data-es="Volver arriba ↑">Back to top ↑</a></div></footer>
 <dialog id="navigation" aria-label="Menu"><div class="bar row"><span class="brand">up<i>p</i>eria</span><button class="close" aria-label="Close">×</button></div><nav></nav></dialog>
 <dialog id="case" aria-labelledby="name"><div class="bar row"><span class="brand">up<i>p</i>eria</span><button class="close" aria-label="Close">×</button></div><div class="caseBody"><img alt=""><div><span class="micro" id="status"></span><h2 id="name"></h2><p id="desc"></p><div id="credit"></div><div class="row"><a class="line" id="visit" target="_blank" rel="noopener" data-es="Visitar ↗">Visit site ↗</a><button id="next" data-es="Siguiente →">Next project →</button></div></div></div></dialog>
+<script src="gsap.min.js"></script>
 <script>
 
 const projects=[
@@ -117,10 +147,13 @@ function openCase(i){
 }
 all('[data-id]').forEach(b=>b.onclick=()=>openCase(+b.dataset.id))
 $('#next').onclick=()=>openCase((current+1)%projects.length)
-$('#menu').onclick=()=>$('#navigation').showModal()
+$('#menu').onclick=()=>{
+ $('#navigation').showModal()
+ if(animate())gs.fromTo('#navigation a',{opacity:0,y:28},{opacity:1,y:0,duration:.52,stagger:.05,delay:.18,ease:'power3.out',overwrite:true,clearProps:'transform,opacity'})
+}
 function dismiss(d,target){
  if(d.classList.contains('exiting'))return
- function done(){d.close();d.classList.remove('exiting');if(target){location.hash=target;const el=$(target);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView()}}
+ function done(){d.close();d.classList.remove('exiting');if(target)go(target)}
  if(reduce.matches)return done()
  d.classList.add('exiting');Promise.allSettled(d.getAnimations().map(a=>a.finished)).then(done)
 }
@@ -128,12 +161,101 @@ all('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>dismiss(d);d.onc
 all('#navigation a').forEach(a=>a.onclick=e=>{e.preventDefault();dismiss($('#navigation'),a.hash)})
 all('[data-es]').forEach(x=>x.dataset.en=x.innerHTML)
 function language(){
- document.documentElement.lang=es?'es':'en';$('#lang').textContent=es?'EN':'ES'
+ document.documentElement.lang=es?'es':'en';$('#lang').ariaLabel=es?'Idioma':'Language'
+ $('#navigation').ariaLabel=es?'Menú':'Menu'
+ all('#lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.lang===document.documentElement.lang)))
+ $('meta[name="description"]').content=es?'Upperia es un estudio digital en Los Ángeles y Cádiz. Explora proyectos de diseño web, desarrollo, contenido y SEO.':englishDescription
  all('[data-es]').forEach(x=>x.innerHTML=x.dataset[es?'es':'en'])
  all('.close').forEach(x=>x.ariaLabel=es?'Cerrar':'Close')
 }
-$('#lang').onclick=()=>{es=!es;language()}
-es=new URLSearchParams(location.search).get('lang')==='es';language()
+const englishDescription=$('meta[name="description"]').content
+const requested=new URLSearchParams(location.search).get('lang')?.toLowerCase()
+es=['es','en'].includes(requested)?requested==='es':/^es(?:-|$)/i.test(navigator.language||navigator.languages?.[0]||'en')
+language()
+
+const gs=window.gsap,animate=()=>gs&&!reduce.matches
+const curtain=$('#curtain')
+function launch(){
+ if(!animate()){curtain.remove();return}
+ const tl=gs.timeline({defaults:{ease:'power3.out'}})
+ tl.from('#curtain .brand',{y:18,opacity:0,duration:.36})
+   .to('#curtain .brand',{opacity:0,y:-16,duration:.22},.55)
+   .to('.blinds b',{yPercent:-101,stagger:.045,duration:.58,ease:'power3.inOut',onComplete:()=>curtain.remove()},.64)
+   .from('.fan',{y:48,scale:.9,duration:.85,clearProps:'transform'},.84)
+   .from('.sheet img',{y:48,opacity:0,stagger:{each:.055,from:'center'},duration:.74,clearProps:'transform,opacity'},.87)
+   .from('.hero h1',{y:45,clipPath:'inset(0 0 105%)',duration:.78,clearProps:'transform,clipPath'},.92)
+   .from('.tagline,.times,header',{opacity:0,y:12,duration:.6,stagger:.045,clearProps:'transform,opacity'},1.11)
+   .from('.dock',{bottom:-80,duration:.65,clearProps:'bottom'},1.05)
+}
+launch()
+let travel
+function interrupt(){travel?.kill()}
+for(const event of ['wheel','touchstart','pointerdown','keydown','popstate'])window.addEventListener(event,interrupt,{passive:true})
+function go(hash){
+ const el=$(hash)
+ if(!el)return
+ interrupt()
+ if(location.hash!==hash)history.pushState(null,'',hash)
+ el.tabIndex=-1;el.focus({preventScroll:true})
+ const dest=Math.max(0,Math.min(scrollY+el.getBoundingClientRect().top-25,document.documentElement.scrollHeight-innerHeight))
+ const move=y=>scrollTo({top:y,behavior:'instant'})
+ if(!animate())return move(dest)
+ const pos={y:scrollY}
+ travel=gs.to(pos,{y:dest,duration:Math.min(1.15,.52+Math.abs(dest-scrollY)/4000),ease:'power3.inOut',onUpdate:()=>move(pos.y)})
+}
+all('header a,.dock a,footer a[href^="#"]').forEach(a=>a.onclick=e=>{
+ if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return
+ e.preventDefault();go(a.hash)
+})
+const servicesUI=all('.service')
+function settle(d,open){
+ d.open=open;d.classList.remove('closing')
+ d.style.height='';d.style.overflow=''
+ d.querySelector('p').removeAttribute('style')
+}
+function expand(d,open){
+ const p=d.querySelector('p'),label=d.querySelector('summary')
+ if(gs)gs.killTweensOf([d,p])
+ if(!animate())return settle(d,open)
+ const start=d.getBoundingClientRect().height,was=d.open
+ d.open=true;d.classList.toggle('closing',!open)
+ d.style.height='auto'
+ const end=open?d.getBoundingClientRect().height:label.getBoundingClientRect().height
+ d.style.height=start+'px';d.style.overflow='hidden'
+ if(!was)gs.set(p,{opacity:0,y:14})
+ gs.to(d,{height:end,duration:open?.62:.46,ease:'power3.inOut',onComplete:()=>settle(d,open)})
+ gs.to(p,{opacity:open?1:0,y:open?0:10,delay:open?.15:0,duration:open?.4:.23,ease:'power2.out'})
+}
+servicesUI.forEach(d=>d.querySelector('summary').onclick=e=>{
+ e.preventDefault()
+ const opening=!d.open||d.classList.contains('closing')
+ if(opening)servicesUI.filter(x=>x!==d&&x.open&&!x.classList.contains('closing')).forEach(x=>expand(x,false))
+ expand(d,opening)
+})
+const fine=matchMedia('(hover:hover) and (pointer:fine)'),pointer=$('#pointer')
+if(gs&&fine.matches){
+ const x=gs.quickTo(pointer,'x',{duration:.13,ease:'power3.out'}),y=gs.quickTo(pointer,'y',{duration:.13,ease:'power3.out'})
+ const stop=()=>document.body.classList.remove('tracking')
+ document.addEventListener('pointermove',e=>{
+   if(e.pointerType!=='mouse'||!animate()||$('dialog[open]'))return stop()
+   if(!document.body.classList.contains('tracking')){gs.set(pointer,{x:e.clientX,y:e.clientY});document.body.classList.add('tracking')}
+   x(e.clientX);y(e.clientY)
+   const view=e.target.closest('.sheet,.preview,.project')
+   pointer.className=view?'view':e.target.closest('button,a,summary')?'hot':''
+ },{passive:true})
+ document.documentElement.addEventListener('pointerleave',stop)
+ window.addEventListener('blur',stop)
+ document.addEventListener('keydown',stop)
+ all('dialog').forEach(d=>d.addEventListener('close',stop))
+}
+
+all('#lang button').forEach(b=>b.onclick=()=>{
+ if(b.lang===document.documentElement.lang)return
+ es=b.lang==='es';language()
+ const url=new URL(location.href);url.searchParams.set('lang',b.lang)
+ try{history.replaceState(history.state,'',url)}catch{}
+ if(animate())gs.fromTo('.tagline,.headLinks>a,.dock a',{opacity:.15,y:5},{opacity:1,y:0,duration:.37,overwrite:'auto',clearProps:'transform,opacity'})
+})
 function clock(){for(const [id,zone] of [['la','America/Los_Angeles'],['cadiz','Europe/Madrid']])$('#'+id).textContent=new Date().toLocaleTimeString('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit'})}
 clock();setInterval(clock,15000)
 const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('waiting');reveal.unobserve(e.target)}}))
