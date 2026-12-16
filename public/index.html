@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f6f4"><meta name="description" content="Upperia is a digital studio in Los Angeles and Cádiz. Explore our web design, development, content and search projects."><title>Upperia — Independent Digital Studio</title>
-<style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101011"><meta name="description" content="Upperia is a digital studio in Los Angeles and Cádiz. Explore our web design, development, content and search projects."><title>Upperia — Independent Digital Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2066%22%20fill%3D%22%23a1bd16%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M1%2043C1%2025%2014%208%2036%202%2025%2017%2020%2030%2020%2041%2020%2055%2031%2056%2041%2038L52%2017Q58%205%2079%201L58%2043C49%2061%2039%2065%2021%2065%208%2065%201%2057%201%2043Z%22%2F%3E%3Cpath%20d%3D%22M47%2064Q61%2057%2067%2039L78%2017C78%2042%2071%2060%2047%2064Z%22%2F%3E%3C%2Fsvg%3E"><style>
 *{box-sizing:border-box}
-:root{--ink:#131313;--paper:#f6f6f4;--lime:#d2fc55;--line:#c5c5c1;--edge:clamp(20px,3vw,72px);--ease:cubic-bezier(.2,.8,.2,1);scroll-behavior:smooth;scroll-padding-top:25px}
+:root{--ink:#131313;--paper:#f6f6f4;--lime:#d2fc55;--line:#c5c5c1;--edge:clamp(20px,3vw,72px);--ease:cubic-bezier(.2,.8,.2,1);scroll-behavior:smooth;scroll-padding-top:78px}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.26 Arial,Helvetica,sans-serif;letter-spacing:-.035em}
 body:has(dialog[open]){overflow:hidden}
 button,a{color:inherit;font:inherit;letter-spacing:inherit;text-decoration:none;cursor:pointer;background:none;padding:0;border:0}
@@ -11,40 +11,17 @@ h1,h2,h3,p{margin:0;font-weight:inherit}
 img{display:block;width:100%}
 .row{display:flex;align-items:center;justify-content:space-between;gap:14px}
 .micro,time{font:12px/1.25 'Courier New',monospace;text-transform:uppercase;letter-spacing:.025em}
-header{position:absolute;inset:0 0 auto;padding:24px var(--edge);z-index:4;font-size:17px;font-weight:600}
-.brand{font:bold 31px/1 Arial;letter-spacing:-.085em}
-.brand i{font:italic 35px/1 Georgia;letter-spacing:-.09em}
-.headLinks{display:flex;gap:28px;align-items:center}
-.line{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .4s var(--ease);padding:4px 0}
-.line:hover,.line:focus-visible{background-size:100% 1px}
-
-.hero{height:max(690px,100svh);display:grid;place-content:center;position:relative;text-align:center;isolation:isolate;overflow:clip;--w:min(100vw,158svh,2000px)}
-.hero h1{font-size:calc(var(--w)*.197);font-weight:600;line-height:.98;letter-spacing:-.088em;padding-right:.075em;position:relative;pointer-events:none;z-index:1}
-.hero h1 i{font:italic .99em/.85 'Times New Roman',serif;letter-spacing:-.06em}
-.fan{position:relative;width:var(--w);height:calc(var(--w)*.189);margin:auto auto calc(var(--w)*-.022);perspective:1500px}
-.sheet{position:absolute;top:20%;width:26%;left:37%;transform:translate(calc(var(--k)*62%),calc(var(--k)*var(--k)*6%)) rotate(calc(var(--k)*9deg));transition:transform .65s var(--ease),filter .4s;filter:grayscale(.8);z-index:var(--z)}
-.sheet img{box-shadow:0 12px 40px #0002,0 0 0 1px #0001;aspect-ratio:1.6;background:#ddd}
-.sheet:nth-child(3){filter:none}
-@media(hover:hover){.sheet:hover,.sheet:focus-visible{filter:none;z-index:8;transform:translate(calc(var(--k)*59%),-16%) rotate(calc(var(--k)*3deg)) scale(1.09)}.fan:has(.sheet:hover){z-index:2}}
-.tagline{font-size:clamp(18px,1.56vw,34px);line-height:1.12;letter-spacing:-.045em;max-width:24em;text-wrap:balance;margin:2.1vw auto 0}
-.times{position:absolute;bottom:32px;left:var(--edge);right:var(--edge);text-align:left}
-.times div:last-child{text-align:right}
-time{display:block;margin-top:3px;color:#555}
-.dock{position:fixed;z-index:10;bottom:max(20px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border-radius:48px;display:flex;align-items:center;background:#161616;color:white;padding:6px;box-shadow:0 6px 24px #0002;white-space:nowrap;font-size:15px}
-.dock a,.dock button{padding:0 17px;height:44px;display:flex;align-items:center;gap:12px;border-radius:32px;transition:background .3s,color .3s}
 .dock a:hover,.dock a.active{background:#383838}.dock button{background:var(--lime);color:#111;font-weight:600}.lines{display:grid;gap:4px;width:19px;transition:rotate .4s var(--ease)}.lines:before,.lines:after{content:'';height:1.5px;background:currentColor}#menu:hover .lines{rotate:90deg}
 section,footer{padding:clamp(70px,8vw,180px) var(--edge)}
 section{border-top:1px solid var(--line)}
-h2{font-size:clamp(58px,8.4vw,180px);letter-spacing:-.078em;line-height:1;font-weight:500}
+h2{font-size:clamp(58px,8.4vw,180px);letter-spacing:-.06em;line-height:1;font-weight:500}
 h2 em{font-family:Georgia,serif;font-weight:400}
 .sectionTitle{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5vw;gap:18px}
 .sectionTitle p{max-width:24em;line-height:1.4;color:#545454}
 .index{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:center}
-.preview{position:relative;overflow:hidden;aspect-ratio:1.6;background:#e4e4e2}
-.preview img{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:.65s var(--ease)}.preview .shown{opacity:1;transform:none}
-.project,.service summary,.founder{display:flex;align-items:center;width:100%;text-align:left;gap:1.5vw;padding:1.65vw 0;border-top:1px solid var(--line);font-size:clamp(24px,3.1vw,70px);letter-spacing:-.06em;line-height:1.08;transition:color .4s,padding .45s var(--ease)}
-.project:last-child,.service:last-child,.founder:last-child{border-bottom:1px solid var(--line)}
-.project img{display:none}.project b{font-weight:400;margin-left:auto;font-size:.62em}.project.active{padding-left:12px}.project.active .micro{background:var(--lime)}.project .micro{padding:4px}
+.service summary,.founder{display:flex;align-items:center;width:100%;text-align:left;gap:1.5vw;padding:1.65vw 0;border-top:1px solid var(--line);font-size:clamp(24px,3.1vw,70px);letter-spacing:-.06em;line-height:1.08;transition:color .4s,padding .45s var(--ease)}
+.service:last-child,.founder:last-child{border-bottom:1px solid var(--line)}
+
 #services{background:#e8e8e6}.service summary{cursor:pointer;list-style:none;padding:2.4vw 0;font-size:clamp(32px,5vw,110px)}summary::-webkit-details-marker{display:none}
 .service summary:after{content:'+';margin-left:auto;transition:rotate .45s var(--ease);font-weight:300}.service[open] summary:after{rotate:45deg}
 .service p,.intro{font-size:clamp(21px,2.4vw,48px);line-height:1.15;letter-spacing:-.045em;max-width:30em;margin:0 0 40px}
@@ -55,7 +32,7 @@ dialog{border:none;margin:0;padding:0;max-width:none;max-height:none;width:100%;
 dialog::backdrop{background:#1116}
 dialog[open]{animation:unfold .62s var(--ease) both}
 dialog.exiting{animation:fold .42s var(--ease) both}
-@keyframes unfold{from{clip-path:inset(92% 43% 2% round 42px)}to{clip-path:inset(0 round 0)}}
+@keyframes unfold{from{clip-path:inset(2% 43% 92% round 42px)}to{clip-path:inset(0 round 0)}}
 @keyframes fold{to{clip-path:inset(0 0 100%)}}
 .bar{padding:20px var(--edge);position:sticky;top:0;background:inherit;z-index:2}
 .close{border-radius:50%;width:46px;height:46px;font-size:29px;background:var(--lime);color:#111}
@@ -65,7 +42,7 @@ dialog.exiting{animation:fold .42s var(--ease) both}
 #navigation a:after{content:'↗';margin-left:auto;font-size:.55em}
 #case{background:var(--paper);color:var(--ink)}.caseBody{padding:3vw var(--edge) 80px;display:grid;grid-template-columns:1.4fr 1fr;gap:4vw;align-items:center}.caseBody h2{font-size:clamp(46px,6vw,120px);margin:22px 0}.caseBody p{font-size:clamp(19px,1.65vw,36px);margin-bottom:20px}.caseBody .row{margin-top:42px}
 @media(min-width:761px){.hero{min-height:700px}}
-@media(max-width:760px){.hero{--w:140vw;height:max(620px,100svh)}.headLinks>a:first-child{display:none}.headLinks{gap:12px}.brand{font-size:26px}.hero h1{font-size:27vw}.fan{height:31vw;margin-bottom:-2vw}.sheet{width:32%;left:34%;transform:translate(calc(var(--k)*35%),calc(var(--k)*var(--k)*5%)) rotate(calc(var(--k)*10deg))}.tagline{max-width:86vw;margin-top:7vw}.times{bottom:104px}.dock a,.dock button{padding:0 14px}.sectionTitle{display:block;margin-bottom:35px}.sectionTitle p{margin-top:20px}.index,.caseBody{display:block}.preview,.project .micro{display:none}.project,.project.active{padding:18px 0;gap:14px}.project img{display:block;width:26%}.service summary,.founder{padding:24px 0}.founder{display:grid;gap:12px}.founder small{text-align:left}.intro{margin:32px 0 48px}.caseBody img{margin-bottom:32px}#navigation a{font-size:13vw;padding:15px 0}.micro,time{font-size:11px}}
+@media(max-width:760px){.sectionTitle{display:block;margin-bottom:35px}.sectionTitle p{margin-top:20px}.caseBody{display:block}.service summary,.founder{padding:24px 0}.founder{display:grid;gap:12px}.founder small{text-align:left}.intro{margin:32px 0 48px}.caseBody img{margin-bottom:32px}#navigation a{font-size:13vw;padding:15px 0}.micro,time{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){.reveal{transition:opacity .75s,translate .9s var(--ease)}.waiting{opacity:0;translate:0 36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
@@ -87,8 +64,8 @@ dialog.exiting{animation:fold .42s var(--ease) both}
 #pointer.hot span{width:32px;height:32px;background:radial-gradient(var(--lime) 0 3px,#111 3px 4px,transparent 4px);box-shadow:0 0 0 1px #999}
 #pointer.view span{width:68px;height:68px;background:var(--lime);font-size:26px;box-shadow:none}
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
-body.tracking:not(:has(dialog[open])),body.tracking:not(:has(dialog[open])) :is(a,button,summary){cursor:none}
-body.tracking:not(:has(dialog[open])) #pointer{opacity:1}
+body.tracking,body.tracking :is(a,button,summary,dialog,dialog *){cursor:none}
+body.tracking #pointer{opacity:1}
 }
 .service{overflow:clip;overflow-clip-margin:5px}
 .service p{padding-bottom:40px;margin:0}
@@ -97,63 +74,116 @@ body.tracking:not(:has(dialog[open])) #pointer{opacity:1}
 .service summary:hover:after{color:#646464}
 @media(max-width:370px){.headLinks{gap:7px;font-size:15px}.brand{font-size:23px}.dock a,.dock button{padding:0 10px}.project,.project.active{font-size:21px;gap:8px}}
 @media(prefers-reduced-motion:reduce){#curtain,#pointer{display:none}}
+
+:root{--edge:clamp(22px,5vw,110px);--night:#101011}
+header{position:fixed;inset:0 0 auto;padding:16px var(--edge);display:flex;align-items:center;justify-content:space-between;color:#fafaf8;background:#101011ed;backdrop-filter:blur(16px);z-index:20;gap:12px}
+.brand{display:block;width:52px;color:var(--lime)}
+.brand svg{display:block;width:100%;transition:transform .55s var(--ease)}a.brand:hover svg{transform:rotate(-9deg)}
+.dock{display:flex;align-items:center;background:#262628;border:1px solid #ffffff15;padding:4px;border-radius:40px;position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:15px}
+.dock a,.dock button{padding:0 18px;height:40px;display:flex;align-items:center;gap:10px;border-radius:32px;transition:background .3s,color .3s}
+.headLinks,.times,.baseline,.baseline a{display:flex;align-items:center;gap:18px}
+.talk,.down{border-radius:40px;display:grid;place-items:center;transition:background .4s,color .4s}
+.talk{padding:13px 22px;background:var(--lime);color:var(--ink);font-weight:600}
+.talk:hover,.down:hover{background:#fff;color:#111}
+.hero{background:var(--night);color:var(--paper);min-height:max(740px,100svh);padding:130px var(--edge) 115px;position:relative;overflow:clip;display:flex;align-items:center;isolation:isolate}
+.wave{position:absolute;width:76vw;right:-18vw;top:50%;translate:0 -50%;z-index:-1;mask-image:linear-gradient(90deg,transparent 11%,black 40%);pointer-events:none}
+.kicker{display:flex;align-items:center;gap:12px;letter-spacing:.12em;font-size:14px}
+.kicker:before{content:'';background:var(--lime);width:8px;height:8px;border-radius:100%}
+h1{font-size:min(9.7vw,18svh);line-height:.96;letter-spacing:-.068em;margin:3vw 0 2.4vw -.06em}
+h1 span{display:block;overflow:clip;padding:0 .14em .14em 0;margin-bottom:-.14em}
+h1 b,h1 i{display:block;font-weight:500}
+h1 i{font-family:Georgia,'Times New Roman',serif;color:var(--lime);letter-spacing:-.06em;font-size:1.13em;line-height:.99}
+.tagline{font-size:clamp(19px,1.56vw,34px);line-height:1.28;max-width:23em;letter-spacing:-.03em;color:#ceced0;text-wrap:pretty}
+.baseline{position:absolute;inset:auto var(--edge) 30px;justify-content:space-between;border-top:1px solid #ffffff38;padding-top:20px}
+.down{width:42px;height:42px;border:1px solid #777;font-size:23px}
+.baseline a:hover .down{background:var(--lime);color:#111}
+.times{gap:4vw}.times time{color:var(--lime);margin-left:6px}
+#work{background:#c9c9c7}
+#projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw 2.4vw}
+.tile{text-align:left;display:block;width:100%}
+.frame{display:grid;place-items:center;aspect-ratio:1.44;overflow:hidden;background:var(--color);position:relative;isolation:isolate}
+.frame:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 5% 0%,#fff4,transparent 60%),linear-gradient(140deg,transparent 55%,#0003)}
+.tile img{width:82%;box-shadow:0 24px 48px #0004;transition:transform 1s var(--ease)}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.09)}
+.tile strong{font-size:clamp(26px,3vw,68px);font-weight:500;letter-spacing:-.06em}
+.tile .row{margin:14px 0 5px;font-size:26px}
+.tile:last-child{grid-column:1/-1}.tile:last-child .frame{aspect-ratio:2.55}.tile:last-child img{width:54%}
+#services{background:#19191b;color:#f4f4f2}.service summary{border-color:#555}.service summary:after{color:var(--lime)}
+#about{background:#e5e4de}
+footer{padding-bottom:45px}
+#curtain .brand{width:100px;color:var(--lime)}
+#lang{background:#303033;color:#ddd}#lang:before{background:#eee}#lang button[aria-pressed=true]{color:#111}
+#case .brand{color:#111}
+@media(max-width:1070px){.dock a{display:none}.dock{position:static;transform:none;margin-right:auto}.hero{min-height:max(720px,100svh)}.wave{right:-22vw;width:78vw}.times time{display:block;margin:4px 0 0}}
+@media(max-width:760px){
+header{padding:14px 16px;gap:8px}.brand{width:38px}.dock button{padding:0 12px;height:36px;font-size:14px}.dock{padding:0}.headLinks{gap:8px}.talk{padding:11px 12px;font-size:14px}#lang button{width:31px;height:28px}#lang:before{width:31px}
+.hero{padding:110px var(--edge) 125px;align-items:flex-end;min-height:max(720px,100svh)}
+.wave{width:130vw;top:28%;right:-30vw;opacity:.85;mask-image:linear-gradient(#000 35%,transparent 80%)}
+.kicker{font-size:12px}h1{font-size:14.5vw;margin:22px 0 30px -.05em}.tagline{font-size:18px;max-width:21em}
+.baseline{bottom:20px;gap:8px}.baseline a{gap:8px;font-size:14px}.times{gap:12px;font-size:10px}.down{width:32px;height:32px;font-size:17px}
+#projects{display:block}.tile+.tile{margin-top:42px}.tile:last-child .frame{aspect-ratio:1.44}.tile:last-child img{width:82%}
+.sectionTitle h2{font-size:12vw}.sectionTitle p{margin-bottom:25px}
+}
+@media(max-width:365px){.talk{padding:10px 8px;font-size:12px}.dock button{padding:0 8px}.brand{width:33px}.lines{display:none}.times{gap:7px}.baseline a{font-size:12px}}
 </style></head>
 <body id="top">
-<div id="curtain" aria-hidden="true"><div class="blinds"><b></b><b></b><b></b><b></b><b></b></div><div class="brand">up<i>p</i>eria</div></div>
+<div id="curtain" aria-hidden="true"><div class="blinds"><b></b><b></b><b></b><b></b><b></b></div><div class="brand"><svg viewBox="0 0 80 66" fill="currentColor" aria-hidden="true"><path d="M1 43C1 25 14 8 36 2 25 17 20 30 20 41 20 55 31 56 41 38L52 17Q58 5 79 1L58 43C49 61 39 65 21 65 8 65 1 57 1 43Z"/><path d="M47 64Q61 57 67 39L78 17C78 42 71 60 47 64Z"/></svg></div></div>
 <div id="pointer" aria-hidden="true"><span>↗</span></div>
-<header class="row"><a class="brand" href="#top">up<i>p</i>eria</a><div class="headLinks"><a class="line" href="#about" data-es="Nosotros">About us</a><a class="line" href="#contact" data-es="Contacto ↗">Contact ↗</a><div id="lang" role="group"><button lang="en" aria-label="English">EN</button><button lang="es" aria-label="Español">ES</button></div></div></header>
-<main><div class="hero"><div class="fan"></div><h1 aria-label="Upperia">up<i>p</i>eria</h1>
-<p class="tagline" data-es="Estudio digital independiente de diseño web, desarrollo y contenido.">Independent digital studio for web design, development and content.</p>
-<div class="times row micro"><div>Los Angeles<time id="la"></time></div><div>Cádiz<time id="cadiz"></time></div></div></div>
-<nav class="dock"><button id="menu" aria-haspopup="dialog" aria-controls="navigation"><i class="lines"></i><span data-es="Menú">Menu</span></button><a href="#work" data-es="Proyectos">Work</a><a href="#services" data-es="Servicios">Services</a></nav>
-<section id="work"><div class="sectionTitle"><h2 data-es="Proyectos">Selected work</h2><p data-es="Una selección del trabajo de Diego Rincón, cofundador de Upperia, con los créditos de cada colaboración.">Selected projects by Upperia co-founder Diego Rincón. Open a project for its story and credits.</p></div><div class="index"><button class="preview"></button><div id="projects"></div></div></section>
+<header><a class="brand" aria-label="Upperia" href="#top"><svg viewBox="0 0 80 66" fill="currentColor" aria-hidden="true"><path d="M1 43C1 25 14 8 36 2 25 17 20 30 20 41 20 55 31 56 41 38L52 17Q58 5 79 1L58 43C49 61 39 65 21 65 8 65 1 57 1 43Z"/><path d="M47 64Q61 57 67 39L78 17C78 42 71 60 47 64Z"/></svg></a>
+<nav class="dock"><button id="menu" aria-haspopup="dialog" aria-controls="navigation"><i class="lines"></i><span data-es="Menú">Menu</span></button><a href="#work" data-es="Proyectos">Work</a><a href="#services" data-es="Servicios">Services</a><a href="#about" data-es="Nosotros">About us</a></nav>
+<div class="headLinks"><div id="lang" role="group"><button lang="en" aria-label="English">EN</button><button lang="es" aria-label="Español">ES</button></div><a class="talk" href="#contact" data-es="Contacto ↗">Contact ↗</a></div></header>
+<main><div class="hero">
+<svg class="wave" style="will-change:transform" viewBox="0 0 900 900" fill="none" aria-hidden="true"><defs><linearGradient id="steel" x2=".95" y2=".35"><stop stop-color="#292929"/><stop offset=".23" stop-color="#ebebeb"/><stop offset=".43" stop-color="#626265"/><stop offset=".65" stop-color="#fff"/><stop offset=".86" stop-color="#525254"/><stop offset="1" stop-color="#bbb"/></linearGradient></defs><g stroke="url(#steel)"></g></svg>
+<div class="copy">
+<div class="micro kicker">Upperia Studio</div>
+<h1><span><b data-es="Webs con">Websites with</b></span> <span><i data-es="carácter.">character.</i></span></h1>
+<p class="tagline" data-es="Diseñamos y desarrollamos webs que reflejan tu marca y facilitan el siguiente paso, desde reservar una mesa hasta contratar a un artista.">We design and build websites that feel like your brand and make the next step easy, from reserving a table to booking an artist.</p>
+</div>
+<div class="baseline"><a href="#work"><span class="down">↓</span><span data-es="Ver proyectos">Explore work</span></a><div class="times micro"><div>Los Angeles <time id="la"></time></div><div>Cádiz <time id="cadiz"></time></div></div></div></div>
+<section id="work"><div class="sectionTitle"><h2 data-es="Proyectos">Selected work</h2><p data-es="De la música en vivo a la gastronomía. Trabajos de Diego Rincón, cofundador de Upperia, y sus colaboradores.">From live music to local restaurants. Projects by co-founder Diego Rincón and collaborators.</p></div><div id="projects"></div></section>
 <section id="services"><div class="sectionTitle"><h2 data-es="Servicios">Services</h2></div><div id="service-list"></div></section>
-<section id="about"><h2 data-es="Nosotros">About us</h2><p class="intro" data-es="Somos Diego y Carlos, dos primos que trabajamos juntos en la web de AMG Booking. Desde Cádiz y Los Ángeles, diseñamos las webs y los contenidos de nuestros clientes en inglés y español.">We’re Diego and Carlos, two cousins who worked together on the AMG Booking website. From Cádiz and Los Angeles, we design websites and create content in English and Spanish.</p>
+<section id="about"><h2 data-es="Nosotros">About us</h2><p class="intro" data-es="Upperia nació de una colaboración entre primos. Empezamos con el rediseño de AMG Booking y hoy trabajamos entre Los Ángeles y Cádiz para crear sitios web en español e inglés.">Upperia started with two cousins working on the redesign of AMG Booking. Today we build websites in English and Spanish from Los Angeles and Cádiz.</p>
 <div class="founder">Diego Rincón<small>CEO &amp; Co-founder<span>Cádiz · ES</span></small></div><div class="founder">Carlos Alberto Sánchez<small>CEO &amp; Co-founder<span>Los Angeles · US</span></small></div></section></main>
 <footer id="contact"><div class="micro" data-es="Contacto">Contact</div><h2 data-es="Hablemos.">Let’s <em>talk.</em></h2><p data-es="Escríbele a Diego">Email Diego</p><a class="email line" href="mailto:diegoarincona99@gmail.com">diegoarincona99@gmail.com ↗</a><div class="row"><span>© Upperia Studio</span><a href="#top" data-es="Volver arriba ↑">Back to top ↑</a></div></footer>
-<dialog id="navigation" aria-label="Menu"><div class="bar row"><span class="brand">up<i>p</i>eria</span><button class="close" aria-label="Close">×</button></div><nav></nav></dialog>
-<dialog id="case" aria-labelledby="name"><div class="bar row"><span class="brand">up<i>p</i>eria</span><button class="close" aria-label="Close">×</button></div><div class="caseBody"><img alt=""><div><span class="micro" id="status"></span><h2 id="name"></h2><p id="desc"></p><div id="credit"></div><div class="row"><a class="line" id="visit" target="_blank" rel="noopener" data-es="Visitar ↗">Visit site ↗</a><button id="next" data-es="Siguiente →">Next project →</button></div></div></div></dialog>
+<dialog id="navigation" aria-label="Menu"><div class="bar row"><span class="brand"><svg viewBox="0 0 80 66" fill="currentColor" aria-hidden="true"><path d="M1 43C1 25 14 8 36 2 25 17 20 30 20 41 20 55 31 56 41 38L52 17Q58 5 79 1L58 43C49 61 39 65 21 65 8 65 1 57 1 43Z"/><path d="M47 64Q61 57 67 39L78 17C78 42 71 60 47 64Z"/></svg></span><button class="close" aria-label="Close">×</button></div><nav></nav></dialog>
+<dialog id="case" aria-labelledby="name"><div class="bar row"><span class="brand"><svg viewBox="0 0 80 66" fill="currentColor" aria-hidden="true"><path d="M1 43C1 25 14 8 36 2 25 17 20 30 20 41 20 55 31 56 41 38L52 17Q58 5 79 1L58 43C49 61 39 65 21 65 8 65 1 57 1 43Z"/><path d="M47 64Q61 57 67 39L78 17C78 42 71 60 47 64Z"/></svg></span><button class="close" aria-label="Close">×</button></div><div class="caseBody"><img alt=""><div><span class="micro" id="status"></span><h2 id="name"></h2><p id="desc"></p><div id="credit"></div><div class="row"><a class="line" id="visit" target="_blank" rel="noopener" data-es="Visitar ↗">Visit site ↗</a><button id="next" data-es="Siguiente →">Next project →</button></div></div></div></dialog>
 <script src="gsap.min.js"></script>
 <script>
 
 const projects=[
-{id:'amg-booking',name:'AMG Booking',type:'Framer / Art direction / CMS',status:['Redesign proposal · In development','Propuesta de rediseño · En desarrollo'],desc:['An editorial redesign for an electronic music booking agency, with artist discovery, CMS profiles and a booking journey.','Rediseño editorial para una agencia de booking de música electrónica, con catálogo de artistas, perfiles CMS y recorrido de contratación.'],credit:['Diego Rincón · Redesign and development. Collaboration with Carlos Sánchez.','Diego Rincón · Rediseño y desarrollo. Colaboración con Carlos Sánchez.'],url:'https://black-snow-897947.framer.app/'},
-{id:'la-lobera',name:'La Lobera',type:'WordPress / Development / SEO',status:['Professional project','Proyecto profesional'],desc:['A custom WordPress experience for a restaurant in Sanlúcar, with search optimization and analytics for reservation interactions.','Web WordPress a medida para un restaurante de Sanlúcar, con SEO y analítica de interacciones de reserva.'],credit:['Diego Rincón · WordPress development and SEO','Diego Rincón · Desarrollo WordPress y SEO'],url:'https://laloberasanlucar.com/'},
-{id:'andrea-garcia',name:'Andrea García',type:'WordPress / UI & UX',status:['Redesign · In development','Rediseño · En desarrollo'],desc:['A custom portfolio theme with expressive typography, project-led navigation and a distinctive visual identity.','Tema de portafolio personalizado con tipografía expresiva, navegación por proyectos e identidad visual propia.'],credit:['Diego Rincón · Redesign and WordPress development','Diego Rincón · Rediseño y desarrollo WordPress'],url:'https://andreagdesign.upperia.workers.dev/'},
-{id:'unu-biolac',name:'UNU-BIOLAC',type:'Drupal / CMS / Content',status:['Professional contribution','Colaboración profesional'],desc:['Contribution to the UNU-BIOLAC web presence, working on Drupal content and site structure.','Colaboración en la presencia web de UNU-BIOLAC mediante contenidos y estructura en Drupal.'],credit:['Diego Rincón · Drupal and content contribution','Diego Rincón · Colaboración en Drupal y contenidos'],url:'https://unu.edu/biolac'},
-{id:'fv-logistica',name:'FV Logística',type:'Wix / Design / Development',status:['Completed client project','Proyecto de cliente completado'],desc:['A corporate Wix website presenting logistics services through clear navigation and accessible contact paths.','Web corporativa en Wix para presentar servicios logísticos con navegación clara y vías de contacto.'],credit:['Diego Rincón and Ana Coa · Design and development','Diego Rincón y Ana Coa · Diseño y desarrollo'],url:'https://www.fvlogistica.com/'}
+{id:'amg-booking',name:'AMG Booking',type:'Framer / Art direction / CMS',status:['Redesign proposal · In development','Propuesta de rediseño · En desarrollo'],desc:['An editorial redesign for an electronic music booking agency, with artist discovery, CMS profiles and a booking journey.','El catálogo permite explorar artistas de música electrónica, conocer su trayectoria y solicitar una fecha. El equipo puede actualizar cada perfil desde Framer.'],credit:['Diego Rincón · Redesign and development. Collaboration with Carlos Sánchez.','Diego Rincón · Rediseño y desarrollo. Colaboración con Carlos Sánchez.'],url:'https://black-snow-897947.framer.app/'},
+{id:'la-lobera',name:'La Lobera',type:'WordPress / Development / SEO',status:['Professional project','Proyecto profesional'],desc:['A custom WordPress experience for a restaurant in Sanlúcar, with search optimization and analytics for reservation interactions.','Diego trabajó en el recorrido desde la búsqueda local hasta el botón de reserva. La web de este restaurante de Sanlúcar usa WordPress y registra los clics en ese botón.'],credit:['Diego Rincón · WordPress development and SEO','Diego Rincón · Desarrollo WordPress y SEO'],url:'https://laloberasanlucar.com/'},
+{id:'andrea-garcia',name:'Andrea García',type:'WordPress / UI & UX',status:['Redesign · In development','Rediseño · En desarrollo'],desc:['A custom portfolio theme with expressive typography, project-led navigation and a distinctive visual identity.','El portfolio de Andrea da protagonismo a las imágenes. Cada proyecto combina galerías a pantalla completa con notas sobre el proceso de diseño.'],credit:['Diego Rincón · Redesign and WordPress development','Diego Rincón · Rediseño y desarrollo WordPress'],url:'https://andreagdesign.upperia.workers.dev/'},
+{id:'unu-biolac',name:'UNU-BIOLAC',type:'Drupal / CMS / Content',status:['Professional contribution','Colaboración profesional'],desc:['Contribution to the UNU-BIOLAC web presence, working on Drupal content and site structure.','Diego colaboró en la organización de las páginas y la actualización de contenidos en Drupal para el programa UNU-BIOLAC.'],credit:['Diego Rincón · Drupal and content contribution','Diego Rincón · Colaboración en Drupal y contenidos'],url:'https://unu.edu/biolac'},
+{id:'fv-logistica',name:'FV Logística',type:'Wix / Design / Development',status:['Completed client project','Proyecto de cliente completado'],desc:['A corporate Wix website presenting logistics services through clear navigation and accessible contact paths.','Diego y Ana organizaron la oferta de transporte por servicio y facilitaron el acceso al contacto desde la web de FV Logística.'],credit:['Diego Rincón and Ana Coa · Design and development','Diego Rincón y Ana Coa · Diseño y desarrollo'],url:'https://www.fvlogistica.com/'}
 ];
 let es=false,current=null;const $=s=>document.querySelector(s),tr=a=>a[es?1:0];
-const services=[['Web design & development','Diseño y desarrollo web','Custom websites, landing pages and online stores built around your business.','Webs a medida, páginas de campaña y tiendas online adaptadas a tu negocio.'],['Content & social media','Contenido y redes sociales','Visual content, publishing plans and community management.','Contenido visual, planificación de publicaciones y gestión de comunidades.'],['SEO & analytics','SEO y analítica','Search optimization and measurement for your website and local presence.','Optimización para buscadores y medición de tu web y presencia local.']];
+const services=[['Web design & development','Diseño y desarrollo web','We map the steps from a visitor’s first click to a booking, enquiry or purchase, then design and build each page.','Definimos cómo pasa una persona de la primera visita a una reserva, una consulta o una compra. Después diseñamos y desarrollamos cada página.'],['Content & social media','Contenido y redes sociales','We plan your social calendar, design posts and respond to your community in your brand’s voice.','Planificamos el calendario de tus redes, diseñamos las publicaciones y respondemos a tu comunidad con la voz de tu marca.'],['SEO & analytics','SEO y analítica','We optimize your site and business listing for local searches and set up tracking to see which visits lead to enquiries or bookings.','Optimizamos tu web y tu ficha de negocio para búsquedas locales. Configuramos la analítica para saber qué visitas generan consultas o reservas.']];
 
 const all=s=>[...document.querySelectorAll(s)],reduce=matchMedia('(prefers-reduced-motion: reduce)')
 const source=p=>'projects/'+p.id+'.svg', img=p=>'<img alt="" src="'+source(p)+'">'
 const pages=[['top','Home','Inicio'],['work','Work','Proyectos'],['services','Services','Servicios'],['about','About us','Nosotros'],['contact','Contact','Contacto']]
 $('#navigation nav').innerHTML=pages.map(([id,en,sp],i)=>'<a href="#'+id+'"><span class="micro">0'+(i+1)+'</span><span data-es="'+sp+'">'+en+'</span></a>').join('')
-$('.fan').innerHTML=[3,2,1,0,4].map((n,i)=>'<button class="sheet" data-id="'+n+'" style="--k:'+(i-2)+';--z:'+(4-Math.abs(i-2))+'" aria-label="'+projects[n].name+'">'+img(projects[n])+'</button>').join('')
-$('.preview').innerHTML=projects.map(img).join('')
-$('#projects').innerHTML=projects.map((p,i)=>'<button class="project" data-id="'+i+'"><span class="micro">0'+(i+1)+'</span>'+img(p)+p.name+'<b>↗</b></button>').join('')
+const tones=['#4b405e','#8d7259','#a6a99b','#69899c','#485054']
+const categories=[['Artist booking','Contratación de artistas'],['Restaurant','Restaurante'],['Design portfolio','Portfolio de diseño'],['Education & research','Educación e investigación'],['Transport & logistics','Transporte y logística']]
+$('#projects').innerHTML=projects.map((p,i)=>'<button class="tile" data-id="'+i+'"><span class="frame" style="--color:'+tones[i]+'">'+img(p)+'</span><span class="row"><strong>'+p.name+'</strong>↗</span><span class="micro" data-es="'+categories[i][1]+'">'+categories[i][0]+'</span></button>').join('')
 $('#service-list').innerHTML=services.map(s=>'<details class="service"><summary data-es="'+s[1]+'">'+s[0]+'</summary><p data-es="'+s[3]+'">'+s[2]+'</p></details>').join('')
-const shots=all('.preview img'),rows=all('.project')
-function select(i){shots.forEach((s,j)=>{s.classList.toggle('shown',j===i);rows[j].classList.toggle('active',j===i)});$('.preview').ariaLabel=projects[i].name;$('.preview').onclick=()=>openCase(i)}
-rows.forEach((b,i)=>{b.onpointerenter=b.onfocus=()=>select(i)})
-select(1)
 function openCase(i){
  current=i;const p=projects[i],d=$('#case')
  $('.caseBody img').src=source(p);$('.caseBody img').alt=p.name;$('#status').textContent=tr(p.status);$('#name').textContent=p.name;$('#desc').textContent=tr(p.desc);$('#credit').textContent=tr(p.credit);$('#visit').href=p.url
- if(!d.open)d.showModal()
+ if(!d.open){d.showModal();d.append(pointer)}
  else if(!reduce.matches)$('.caseBody').animate([{clipPath:'inset(0 100% 0 0)',transform:'translateX(-22px)'},{clipPath:'inset(0)',transform:'none'}],{duration:540,easing:'cubic-bezier(.2,.8,.2,1)'})
  d.scrollTop=0
 }
 all('[data-id]').forEach(b=>b.onclick=()=>openCase(+b.dataset.id))
 $('#next').onclick=()=>openCase((current+1)%projects.length)
 $('#menu').onclick=()=>{
- $('#navigation').showModal()
+ $('#navigation').showModal();$('#navigation').append(pointer)
  if(animate())gs.fromTo('#navigation a',{opacity:0,y:28},{opacity:1,y:0,duration:.52,stagger:.05,delay:.18,ease:'power3.out',overwrite:true,clearProps:'transform,opacity'})
 }
 function dismiss(d,target){
  if(d.classList.contains('exiting'))return
- function done(){d.close();d.classList.remove('exiting');if(target)go(target)}
+ function done(){document.body.append(pointer);d.close();d.classList.remove('exiting');if(target)go(target)}
  if(reduce.matches)return done()
  d.classList.add('exiting');Promise.allSettled(d.getAnimations().map(a=>a.finished)).then(done)
 }
@@ -181,13 +211,21 @@ function launch(){
  tl.from('#curtain .brand',{y:18,opacity:0,duration:.36})
    .to('#curtain .brand',{opacity:0,y:-16,duration:.22},.55)
    .to('.blinds b',{yPercent:-101,stagger:.045,duration:.58,ease:'power3.inOut',onComplete:()=>curtain.remove()},.64)
-   .from('.fan',{y:48,scale:.9,duration:.85,clearProps:'transform'},.84)
-   .from('.sheet img',{y:48,opacity:0,stagger:{each:.055,from:'center'},duration:.74,clearProps:'transform,opacity'},.87)
-   .from('.hero h1',{y:45,clipPath:'inset(0 0 105%)',duration:.78,clearProps:'transform,clipPath'},.92)
-   .from('.tagline,.times,header',{opacity:0,y:12,duration:.6,stagger:.045,clearProps:'transform,opacity'},1.11)
-   .from('.dock',{bottom:-80,duration:.65,clearProps:'bottom'},1.05)
+   .from('.wave',{opacity:0,duration:1.55},.78)
+   .from('h1 b,h1 i',{yPercent:120,rotation:4,stagger:.13,duration:.88,clearProps:'transform'},.84)
+   .from('.kicker,.tagline,.baseline,header',{opacity:0,y:14,duration:.62,stagger:.06,clearProps:'transform,opacity'},1.04)
 }
+const ribbon=$('.wave g')
+ribbon.innerHTML=Array.from({length:80},(_,i)=>{
+ const t=i/79
+ return '<path stroke-width="1.25" d="M '+(980-t*210)+' -100 C '+(890-640*t)+' '+(290+170*t)+' '+(105+670*t)+' '+(85+510*t)+' '+(220+180*t)+' '+(420+155*t)+' S '+(890-400*t)+' '+(790-550*t)+' 990 '+(490+460*t)+'"/>'
+}).join('')
 launch()
+if(animate()){
+ const drift=$('.wave').animate([{transform:'rotate(0deg)'},{transform:'rotate(-9deg)'}],{duration:9000,iterations:Infinity,direction:'alternate',easing:'ease-in-out'})
+ new IntersectionObserver(([entry])=>!entry.isIntersecting||reduce.matches?drift.pause():drift.play()).observe($('.hero'))
+ reduce.addEventListener('change',()=>reduce.matches?drift.pause():drift.play())
+}
 let travel
 function interrupt(){travel?.kill()}
 for(const event of ['wheel','touchstart','pointerdown','keydown','popstate'])window.addEventListener(event,interrupt,{passive:true})
@@ -197,13 +235,13 @@ function go(hash){
  interrupt()
  if(location.hash!==hash)history.pushState(null,'',hash)
  el.tabIndex=-1;el.focus({preventScroll:true})
- const dest=Math.max(0,Math.min(scrollY+el.getBoundingClientRect().top-25,document.documentElement.scrollHeight-innerHeight))
+ const dest=Math.max(0,Math.min(scrollY+el.getBoundingClientRect().top-78,document.documentElement.scrollHeight-innerHeight))
  const move=y=>scrollTo({top:y,behavior:'instant'})
  if(!animate())return move(dest)
  const pos={y:scrollY}
  travel=gs.to(pos,{y:dest,duration:Math.min(1.15,.52+Math.abs(dest-scrollY)/4000),ease:'power3.inOut',onUpdate:()=>move(pos.y)})
 }
-all('header a,.dock a,footer a[href^="#"]').forEach(a=>a.onclick=e=>{
+all('header a,.baseline a,footer a[href^="#"]').forEach(a=>a.onclick=e=>{
  if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return
  e.preventDefault();go(a.hash)
 })
@@ -237,16 +275,16 @@ if(gs&&fine.matches){
  const x=gs.quickTo(pointer,'x',{duration:.13,ease:'power3.out'}),y=gs.quickTo(pointer,'y',{duration:.13,ease:'power3.out'})
  const stop=()=>document.body.classList.remove('tracking')
  document.addEventListener('pointermove',e=>{
-   if(e.pointerType!=='mouse'||!animate()||$('dialog[open]'))return stop()
+   if(e.pointerType!=='mouse'||!animate())return stop()
    if(!document.body.classList.contains('tracking')){gs.set(pointer,{x:e.clientX,y:e.clientY});document.body.classList.add('tracking')}
    x(e.clientX);y(e.clientY)
-   const view=e.target.closest('.sheet,.preview,.project')
+   const view=e.target.closest('.tile')
    pointer.className=view?'view':e.target.closest('button,a,summary')?'hot':''
  },{passive:true})
  document.documentElement.addEventListener('pointerleave',stop)
  window.addEventListener('blur',stop)
  document.addEventListener('keydown',stop)
- all('dialog').forEach(d=>d.addEventListener('close',stop))
+ 
 }
 
 all('#lang button').forEach(b=>b.onclick=()=>{
@@ -254,12 +292,12 @@ all('#lang button').forEach(b=>b.onclick=()=>{
  es=b.lang==='es';language()
  const url=new URL(location.href);url.searchParams.set('lang',b.lang)
  try{history.replaceState(history.state,'',url)}catch{}
- if(animate())gs.fromTo('.tagline,.headLinks>a,.dock a',{opacity:.15,y:5},{opacity:1,y:0,duration:.37,overwrite:'auto',clearProps:'transform,opacity'})
+ if(animate())gs.fromTo('h1 b,h1 i,.tagline,.headLinks>a,.dock a',{opacity:.15,y:5},{opacity:1,y:0,duration:.37,overwrite:'auto',clearProps:'transform,opacity'})
 })
 function clock(){for(const [id,zone] of [['la','America/Los_Angeles'],['cadiz','Europe/Madrid']])$('#'+id).textContent=new Date().toLocaleTimeString('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit'})}
 clock();setInterval(clock,15000)
 const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('waiting');reveal.unobserve(e.target)}}))
-all('.sectionTitle,.index,.service,.intro,.founder,footer h2').forEach(el=>{el.classList.add('reveal','waiting');reveal.observe(el)})
+all('.sectionTitle,.tile,.service,.intro,.founder,footer h2').forEach(el=>{el.classList.add('reveal','waiting');reveal.observe(el)})
 const active=new IntersectionObserver(entries=>entries.forEach(e=>{let a=$('.dock a[href="#'+e.target.id+'"]');if(a)a.classList.toggle('active',e.isIntersecting)}),{rootMargin:'-35% 0px -45%'})
-active.observe($('#work'));active.observe($('#services'))
+active.observe($('#work'));active.observe($('#services'));active.observe($('#about'))
 </script></body></html>
